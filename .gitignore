@@ -1,0 +1,20 @@
+# Build artifacts
+/target/
+
+# Collected stream data & databases
+/data/
+/exports/
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+*.jsonl.gz
+*.csv
+
+# Local config (may contain cookies or proxy credentials)
+collector_config.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
